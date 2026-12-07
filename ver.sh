@@ -1,5 +1,6 @@
 #!/bin/bash
 echo "IOANAAAAA"
+echo "ileana!"
 verifica_ip() {
     local dominio="$1"
     local ip="$2"
